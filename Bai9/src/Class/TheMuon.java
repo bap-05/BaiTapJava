@@ -1,75 +1,51 @@
 package Class;
-
 import java.text.ParseException;
 import java.text.SimpleDateFormat;
 import java.util.Date;
 import java.util.Scanner;
-
 public class TheMuon extends SinhVien {
-	// thuoc tinh
-	private int soMuon;
-	private Date ngayMuon;
-	private Date hanTra;
-	private String soHieu;
-
-	// phuong thuc
-	// ham khoi tao khong doi so
+	private int soMuon_122;
+	private Date ngayMuon_122;
+	private Date hanTra_122;
+	private String soHieu_122;
 	public TheMuon() {
-
 	}
-
-	// ham khoi tao co doi so
 	public TheMuon(int soMuon, Date ngayMuon, String soHieu) {
-		this.soMuon = soMuon;
-		this.ngayMuon = ngayMuon;
-		this.soHieu = soHieu;
+		this.soMuon_122 = soMuon;
+		this.ngayMuon_122 = ngayMuon;
+		this.soHieu_122 = soHieu;
 	}
-
-	// ham nhap
 	public void nhapThongTin(Scanner sc) {
 		super.nhapThongTin(sc);
-
 		System.out.print("\tNhap so muon: ");
-		soMuon = sc.nextInt();
+		soMuon_122 = sc.nextInt();
 		sc.nextLine();
-
 		System.out.print("\tNhap ngay muon: ");
-		String strNgayMuon = sc.nextLine();
-		ngayMuon = strToDate(strNgayMuon);
-
+		String strngayMuon_122 = sc.nextLine();
+		ngayMuon_122 = strToDate(strngayMuon_122);
 		String strNgayTra = "31-12-2020";
-		hanTra = strToDate(strNgayTra);
-
+		hanTra_122 = strToDate(strNgayTra);
 		System.out.println("\tNhap so hieu: ");
-		soHieu = sc.nextLine();
+		soHieu_122 = sc.nextLine();
 	}
-
-	private Date strToDate(String strNgayMuon) {
+	private Date strToDate(String strngayMuon_122) {
 		Date date = null;
-
 		SimpleDateFormat sdf = new SimpleDateFormat("dd-MM-yyyy");
-
 		try {
-			date = sdf.parse(strNgayMuon);
+			date = sdf.parse(strngayMuon_122);
 		} catch (ParseException e) {
 			System.out.println("Loi dinh dang ngay thang!");
 		}
-
 		return date;
 	}
-
-	// ham hien thi
 	public void hienThiThongTin() {
 		super.hienThiThongTin();
-
-		System.out.println("\tSo phieu muon: " + soMuon);
-		System.out.println("\tNgay muon: " + ngayMuon);
-		System.out.println("\tHan tra: " + hanTra);
-		System.out.println("\tSo hieu: " + soHieu);
+		System.out.println("\tSo phieu muon: " + soMuon_122);
+		System.out.println("\tNgay muon: " + ngayMuon_122);
+		System.out.println("\tHan tra: " + hanTra_122);
+		System.out.println("\tSo hieu: " + soHieu_122);
 	}
-
-	// ham lay ra thong tin ve han tra
 	public Date getHanTra() {
-		return hanTra;
+		return hanTra_122;
 	}
 }

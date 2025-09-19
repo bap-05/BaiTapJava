@@ -1,50 +1,36 @@
 package BuildClass;
-
 import java.util.Scanner;
-
 public class BienLai extends KhachHang {
-	// Thuoc tinh
-	private int chiSoMoi;
-	private int chiSoCu;
-	private double tien;
-
-	// Phuong thuc
-	// Ham khoi tao khong doi so
+	private int chiSoMoi_122;
+	private int chiSoCu_122;
+	private double tien_122;
 	public BienLai() {
-
 	}
-
-	// Ham khoi tao co doi so
 	public BienLai(int chiSoMoi, int chiSoCu, double tien) {
-		this.chiSoMoi = chiSoMoi;
-		this.chiSoCu = chiSoCu;
-		this.tien = tien;
+		this.chiSoMoi_122 = chiSoMoi;
+		this.chiSoCu_122 = chiSoCu;
+		this.tien_122 = tien;
 	}
-
 	public BienLai(String tenChuHo, int chiSoMoi, int chiSoCu, double tien) {
-		this.tenChuHo = tenChuHo;
-		this.chiSoMoi = chiSoMoi;
-		this.chiSoCu = chiSoCu;
-		this.tien = tien;
+		this.tenChuHo_122 = tenChuHo;
+		this.chiSoMoi_122 = chiSoMoi;
+		this.chiSoCu_122 = chiSoCu;
+		this.tien_122 = tien;
 	}
-
-	// Ham nhap
 	public void nhapThongTin(Scanner sc) {
 		super.nhapThongTin(sc);
 		System.out.print("\tNhap chi so moi: ");
-		chiSoMoi = sc.nextInt();
+		chiSoMoi_122 = sc.nextInt();
 		sc.nextLine();
 		System.out.print("\tNhap chi so cu: ");
-		chiSoCu = sc.nextInt();
+		chiSoCu_122 = sc.nextInt();
 		sc.nextLine();
-		tien = (chiSoMoi - chiSoCu) * 750;
+		tien_122 = (chiSoMoi_122 - chiSoCu_122) * 750;
 	}
-
-	// Ham hien thi
 	public void hienThiThongTin() {
 		super.hienThiThongTin();
-		System.out.println("\tChi so moi: " + chiSoMoi);
-		System.out.println("\tChi so cu: " + chiSoCu);
-		System.out.println("\tTien: : " + tien);
+		System.out.println("\tChi so moi: " + chiSoMoi_122);
+		System.out.println("\tChi so cu: " + chiSoCu_122);
+		System.out.println("\ttien: : " + tien_122);
 	}
 }

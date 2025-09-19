@@ -1,24 +1,14 @@
 package Class;
-
 import java.util.ArrayList;
 import java.util.Scanner;
-
 public class QuanLySach {
-	// thuoc tinh
-	private ArrayList<TaiLieu> dstl;
-
-	// phuong thuc
-	// ham khoi tao
+	private ArrayList<TaiLieu> dstl_122;
 	public QuanLySach() {
-		dstl = new ArrayList<TaiLieu>(10);
+		dstl_122 = new ArrayList<TaiLieu>(10);
 	}
-
-	// them moi 1 tai lieu
 	public void themTaiLieu(TaiLieu tl) {
-		dstl.add(tl);
+		dstl_122.add(tl);
 	}
-
-	// nhap danh sach tai lieu
 	public void nhapDanhSachTL(Scanner sc) {
 		int chon;
 		String stop;
@@ -52,19 +42,15 @@ public class QuanLySach {
 			stop = sc.nextLine();
 		} while (stop.equals("c"));
 	}
-
-	// tim kiem theo ma tai lieu
 	public void timMaTL(String maTL) {
-		for (TaiLieu tl : dstl) {
+		for (TaiLieu tl : dstl_122) {
 			if (maTL.equals(tl.getMaTaiLieu())) {
 				tl.hienThiThongTin();
 			}
 		}
 	}
-
-	// tim kiem theo loai tai lieu
 	public void timLoaiTL(String loai) {
-		for (TaiLieu tl : dstl) {
+		for (TaiLieu tl : dstl_122) {
 			if (loai.equals("Sach") && (tl instanceof Sach)) {
 				tl.hienThiThongTin();
 			} else if (loai.equals("TapChi") && (tl instanceof TapChi)) {

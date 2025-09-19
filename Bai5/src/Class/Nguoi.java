@@ -1,73 +1,50 @@
 package Class;
-
 import java.text.ParseException;
 import java.text.SimpleDateFormat;
 import java.util.Date;
 import java.util.Scanner;
-
 public class Nguoi {
-	// thuoc tinh
-	private String hoTen;
-	private Date ngaySinh;
-	private String ngheNghiep;
-
-	// phuong thuc
-	// ham khoi tao khong doi so
+	private String hoTen_122;
+	private Date ngaySinh_122;
+	private String ngheNghiep_122;
 	public Nguoi() {
 
 	}
-
-	// ham khoi tao co doi so
 	public Nguoi(String hoTen, Date ngaySinh, String ngheNghiep) {
-		this.hoTen = hoTen;
-		this.ngaySinh = ngaySinh;
-		this.ngheNghiep = ngheNghiep;
+		this.hoTen_122 = hoTen;
+		this.ngaySinh_122 = ngaySinh;
+		this.ngheNghiep_122 = ngheNghiep;
 	}
-
-	// nhap cac thong tung nguoi trong ho gia dinh
 	public void nhapThongTin(Scanner sc) {
 		System.out.print("\tNhap ho ten: ");
-		hoTen = sc.nextLine();
+		hoTen_122 = sc.nextLine();
 		System.out.print("\tNhap ngay sinh: ");
 		String strDate = sc.nextLine();
-		ngaySinh = strToDate(strDate);
+		ngaySinh_122 = strToDate(strDate);
 		System.out.print("\tNhap nghe nghiep: ");
-		ngheNghiep = sc.nextLine();
+		ngheNghiep_122 = sc.nextLine();
 	}
-
-	// ham thuc hien chuyen string sang date
 	private Date strToDate(String strDate) {
 		Date date = null;
-
 		SimpleDateFormat sdf = new SimpleDateFormat("dd-MM-yyyy");
-
 		try {
 			date = sdf.parse(strDate);
 		} catch (ParseException e) {
 			System.out.println("Loi dinh dang ngay thang!");
 		}
-
 		return date;
 	}
-
-	// hien thi ra tung nguoi
 	public void hienThiThongTin() {
-		System.out.println("\tHo ten: " + hoTen);
-		System.out.println("\tNgay sinh: " + dateToString(ngaySinh));
-		System.out.println("\tNghe nghiep: " + ngheNghiep);
+		System.out.println("\tHo ten: " + hoTen_122);
+		System.out.println("\tNgay sinh: " + dateToString(ngaySinh_122));
+		System.out.println("\tNghe nghiep: " + ngheNghiep_122);
 	}
-
-	// ham chuyen dinh dang tu date sang String
 	private String dateToString(Date date) {
 		SimpleDateFormat sdf = new SimpleDateFormat("dd-MM-yyyy");
-
 		String strDate = sdf.format(date);
-
 		return strDate;
 	}
-
-	// ham lay thong tin ve ngay sinh
 	public Date getNgaySinh() {
-		return ngaySinh;
+		return ngaySinh_122;
 	}
 }

@@ -1,52 +1,34 @@
 package Class;
-
 import java.util.Scanner;
-
 public class CBGV extends Nguoi {
-	// thuoc tinh
-	private double luongCung;
-	private double thuong;
-	private double phat;
-	private double luongThucLinh;
-
-	// phuong thuc
-	// ham khoi tao khong doi so
+	private double luongCung_122;
+	private double thuong_122;
+	private double phat_122;
+	private double luongThucLinh_122;
 	public CBGV() {
 
 	}
-
-	// ham nhap
 	public void nhapThongTin(Scanner sc) {
 		super.nhapThongTin(sc);
-
 		System.out.print("\tNhap luong cung: ");
-		luongCung = sc.nextDouble();
+		luongCung_122 = sc.nextDouble();
 		sc.nextLine();
-
 		System.out.print("\tNhap thuong: ");
-		thuong = sc.nextDouble();
+		thuong_122 = sc.nextDouble();
 		sc.nextLine();
-
 		System.out.print("\tNhap phat: ");
-		phat = sc.nextDouble();
+		phat_122 = sc.nextDouble();
 		sc.nextLine();
-
-		// tinh luong
-		luongThucLinh = luongCung + thuong - phat;
+		luongThucLinh_122 = luongCung_122 + thuong_122 - phat_122;
 	}
-
-	// ham hien thi thong tin
 	public void hienThiThongTin() {
 		super.hienThiThongTin();
-
-		System.out.println("\tLuong cung: " + luongCung);
-		System.out.println("\tThuong: " + thuong);
-		System.out.println("\tPhat: " + phat);
-		System.out.println("\tLuong thuc linh: " + luongThucLinh);
+		System.out.println("\tLuong cung: " + luongCung_122);
+		System.out.println("\tthuong: " + thuong_122);
+		System.out.println("\tphat: " + phat_122);
+		System.out.println("\tLuong thuc linh: " + luongThucLinh_122);
 	}
-
-	// ham lay ra thong tin ve luong thuc linh
 	public double getLuongThucLinh() {
-		return luongThucLinh;
+		return luongThucLinh_122;
 	}
 }

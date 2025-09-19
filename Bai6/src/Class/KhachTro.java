@@ -1,58 +1,41 @@
 package Class;
-
 import java.util.Scanner;
-
 public class KhachTro extends Nguoi {
-	// thuoc tinh
-	private int soNgayTro;
-	private String loaiPhong;
-	private double giaPhong;
-
-	// phuong thuc
-	// ham khoi tao khong doi so
+	private int soNgayTro_122;
+	private String loaiPhong_122;
+	private double giaPhong_122;
 	public KhachTro() {
 
 	}
-
-	// ham khoi tao co doi so
 	public KhachTro(String hoTen, int CMND, int soNgayTro, String loaiPhong, double giaPhong) {
-		this.hoTen = hoTen;
-		this.CMND = CMND;
-		this.soNgayTro = soNgayTro;
-		this.loaiPhong = loaiPhong;
-		this.giaPhong = giaPhong;
+		this.hoTen_122= hoTen;
+		this.CMND_122 = CMND;
+		this.soNgayTro_122 = soNgayTro;
+		this.loaiPhong_122 = loaiPhong;
+		this.giaPhong_122 = giaPhong;
 	}
-
-	// ham nhap
 	public void nhapThongTin(Scanner sc) {
 		super.nhapThongTin(sc);
 
 		System.out.print("\tNhap so ngay tro: ");
-		soNgayTro = sc.nextInt();
+		soNgayTro_122 = sc.nextInt();
 		sc.nextLine();
 		System.out.print("\tNhap loai phong: ");
-		loaiPhong = sc.nextLine();
+		loaiPhong_122 = sc.nextLine();
 		System.out.print("\tNhap gia phong: ");
-		giaPhong = sc.nextDouble();
+		giaPhong_122 = sc.nextDouble();
 		sc.nextLine();
 	}
-
-	// ham hien thi
 	public void hienThiThongTin() {
 		super.hienThiThongTin();
-
-		System.out.println("\tSo ngay tro: " + soNgayTro);
-		System.out.println("\tLoai phong: " + loaiPhong);
-		System.out.println("\tGia phong: " + giaPhong);
+		System.out.println("\tSo ngay tro: " + soNgayTro_122);
+		System.out.println("\tLoai phong: " + loaiPhong_122);
+		System.out.println("\tGia phong: " + giaPhong_122);
 	}
-
-	// ham lay ra thong tin so ngay tro
 	public int getSoNgayTro() {
-		return soNgayTro;
+		return soNgayTro_122;
 	}
-
-	// ham lay thong tin gia phong
 	public double getGiaPhong() {
-		return giaPhong;
+		return giaPhong_122;
 	}
 }

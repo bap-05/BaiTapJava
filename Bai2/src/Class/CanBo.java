@@ -1,50 +1,39 @@
 package Class;
-
 import java.util.Scanner;
-
 public class CanBo {
-	// thuoc tinh
-	private String hoTen;
-	private String ngaySinh;
-	private String gioiTinh;
-	private String diaChi;
+	private String hoTen_122;
+	private String ngaySinh_122;
+	private String gioiTinh_122;
+	private String diaChi_122;
 
-	// phuong thuc
-	// ham khoi tao khong doi so
 	public CanBo() {
 
 	}
-
-	// ham khoi tao co doi so
-	public CanBo(String hoten, String ngaySinh, String gioiTinh, String diaChi) {
-		this.hoTen = hoten;
-		this.ngaySinh = ngaySinh;
-		this.gioiTinh = gioiTinh;
-		this.diaChi = diaChi;
+	public CanBo(String hoTen_122, String ngaySinh_122, String gioiTinh_122, String diaChi_122) {
+		this.hoTen_122 = hoTen_122;
+		this.ngaySinh_122 = ngaySinh_122;
+		this.gioiTinh_122 = gioiTinh_122;
+		this.diaChi_122 = diaChi_122;
 	}
 
-	// ham nhap
+
 	public void nhapThongTin(Scanner sc) {
 		System.out.print("\tNhap ho ten: ");
-		hoTen = sc.nextLine();
+		hoTen_122 = sc.nextLine();
 		System.out.print("\tNhap ngay sinh (dd/MM/yyyy): ");
-		ngaySinh = sc.nextLine();
+		ngaySinh_122 = sc.nextLine();
 		System.out.print("\tNhap gioi tinh: ");
-		gioiTinh = sc.nextLine();
+		gioiTinh_122 = sc.nextLine();
 		System.out.print("\tNhap dia chi: ");
-		diaChi = sc.nextLine();
+		diaChi_122 = sc.nextLine();
 	}
-
-	// ham hien thi
 	public void hienThiThongTin() {
-		System.out.println("\tHo ten: " + hoTen);
-		System.out.println("\tNgay sinh: " + ngaySinh);
-		System.out.println("\tGioi tinh: " + gioiTinh);
-		System.out.println("\tDia chi: " + diaChi);
+		System.out.println("\tHo ten: " + hoTen_122);
+		System.out.println("\tNgay sinh: " + ngaySinh_122);
+		System.out.println("\tGioi tinh: " + gioiTinh_122);
+		System.out.println("\tDia chi: " + diaChi_122);
 	}
-
-	// ham lay thong tin ho ten
-	public String getHoTen() {
-		return this.hoTen;
+	public String gethoTen_122() {
+		return this.hoTen_122;
 	}
 }

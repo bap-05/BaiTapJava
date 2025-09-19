@@ -1,114 +1,78 @@
 package Class;
-
 import java.util.Scanner;
-
 public class PhanSo {
-	// thuoc tinh
-	private int tuSo;
-	private int mauSo;
-
-	// phuong thuc
-	// ham khoi tao khong doi so
+	private int tuSo_122;
+	private int mauSo_122;
 	public PhanSo() {
-		tuSo = 0;
-		mauSo = 1;
+		tuSo_122 = 0;
+		mauSo_122 = 1;
 	}
-
-	// ham khoi tao co doi so
-	public PhanSo(int tuSo, int mauSo) {
-		this.tuSo = tuSo;
-		this.mauSo = mauSo;
+	public PhanSo(int tuSo_122, int mauSo_122) {
+		this.tuSo_122 = tuSo_122;
+		this.mauSo_122 = mauSo_122;
 	}
-
-	// ham nhap phan so
 	public void nhapPS(Scanner sc) {
 		int a;
 		int b;
-
 		do {
 			System.out.print("\tNhap vao tu so: ");
 			a = sc.nextInt();
-
 			System.out.print("\tNhap vao mau so: ");
 			b = sc.nextInt();
-
-			// kiem tra
 			if (b == 0) {
 				System.out.println("Mau so khong duoc bang 0. Hay nhap lai!");
 			} else {
-				tuSo = a;
-				mauSo = b;
+				tuSo_122 = a;
+				mauSo_122 = b;
 			}
 		} while (b == 0);
 	}
-
-	// ham hien thi
 	public void hienThiPS() {
-		if (tuSo * mauSo < 0) {
-			System.out.println("\t-" + Math.abs(tuSo) + "/" + Math.abs(mauSo));
+		if (tuSo_122 * mauSo_122 < 0) {
+			System.out.println("\t-" + Math.abs(tuSo_122) + "/" + Math.abs(mauSo_122));
 		} else {
-			System.out.println("\t" + Math.abs(tuSo) + "/" + Math.abs(mauSo));
+			System.out.println("\t" + Math.abs(tuSo_122) + "/" + Math.abs(mauSo_122));
 		}
 	}
-
-	// ham cong
 	public PhanSo congPS(PhanSo ps2) {
-		int a = tuSo * ps2.mauSo + ps2.tuSo * mauSo;
-		int b = mauSo * ps2.mauSo;
+		int a = tuSo_122 * ps2.mauSo_122 + ps2.tuSo_122 * mauSo_122;
+		int b = mauSo_122 * ps2.mauSo_122;
 
 		return new PhanSo(a, b);
 	}
-
-	// ham tru
 	public PhanSo truPS(PhanSo ps2) {
-		int a = tuSo * ps2.mauSo - ps2.tuSo * mauSo;
-		int b = mauSo * ps2.mauSo;
-
+		int a = tuSo_122 * ps2.mauSo_122 - ps2.tuSo_122 * mauSo_122;
+		int b = mauSo_122 * ps2.mauSo_122;
 		return new PhanSo(a, b);
 	}
-
-	// ham nhan
 	public PhanSo nhanPS(PhanSo ps2) {
-		int a = tuSo * ps2.tuSo;
-		int b = mauSo * ps2.mauSo;
-
+		int a = tuSo_122 * ps2.tuSo_122;
+		int b = mauSo_122 * ps2.mauSo_122;
 		return new PhanSo(a, b);
 	}
-
-	// ham chia
 	public PhanSo chiaPS(PhanSo ps2) {
-		int a = tuSo * ps2.mauSo;
-		int b = mauSo * ps2.tuSo;
-
+		int a = tuSo_122 * ps2.mauSo_122;
+		int b = mauSo_122 * ps2.tuSo_122;
 		return new PhanSo(a, b);
 	}
-
-	// ham tim uscln
 	private int timUSCLN(int a, int b) {
 		int r = a % b;
-
 		while (r != 0) {
 			a = b;
 			b = r;
 			r = a % b;
 		}
-
 		return b;
 	}
-
-	// ham kiem tra phan so toi gian hay chua
 	public boolean kiemTraToiGian() {
-		if (timUSCLN(tuSo, mauSo) == 1) {
+		if (timUSCLN(tuSo_122, mauSo_122) == 1) {
 			return true;
 		}
 		return false;
 	}
-
-	// ham toi gian
 	public void toiGianPS() {
-		int x = timUSCLN(tuSo, mauSo);
-
-		tuSo /= x;
-		mauSo /= x;
+		int x = timUSCLN(tuSo_122, mauSo_122);
+		tuSo_122 /= x;
+		mauSo_122 /= x;
 	}
 }

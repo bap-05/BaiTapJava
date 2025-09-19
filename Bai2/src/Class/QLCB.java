@@ -4,21 +4,13 @@ import java.util.ArrayList;
 import java.util.Scanner;
 
 public class QLCB {
-	// thuoc tinh
 	private ArrayList<CanBo> dscb;
-
-	// phuong thuc
-	// ham khoi tao
 	public QLCB() {
 		dscb = new ArrayList<CanBo>(10);
 	}
-
-	// ham them can bo
 	public void themCanBo(CanBo cb) {
 		dscb.add(cb);
 	}
-
-	// ham nhap danh sach
 	public void nhapDanhSach(Scanner sc) {
 		CanBo cb;
 		System.out.print("Nhap vao so luong can bo: ");
@@ -49,19 +41,13 @@ public class QLCB {
 				cb = new KySu();
 				break;
 			}
-
-			// sau khi chon loai can bo thi nhap thong tin cho can bo do
 			cb.nhapThongTin(sc);
-
-			// nhap xong roi thi them can bo vao danh sach
 			themCanBo(cb);
 		}
 	}
-
-	// ham tim kiem theo ten
 	public void timKiemCanBo(String hoTen) {
 		for (CanBo cb : dscb) {
-			if (hoTen.equals(cb.getHoTen())) {
+			if (hoTen.equals(cb.gethoTen_122())) {
 				cb.hienThiThongTin();
 			}
 		}

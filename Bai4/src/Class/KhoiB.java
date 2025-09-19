@@ -1,10 +1,6 @@
 package Class;
 
 public class KhoiB extends KhoiA {
-	// thuoc tinh
-
-	// phuong thuc
-	// ham khoi tao
 	public KhoiB() {
 
 	}

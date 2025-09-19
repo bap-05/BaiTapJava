@@ -1,33 +1,21 @@
 package Class;
-
 import java.util.Scanner;
-
 public class Bao extends TaiLieu {
-	// thuoc tinh
-	private String ngayPhatHanh;
-
-	// phuong thuc
-	// ham khoi tao khong doi so
+	private String ngayPhatHanh_122;
 	public Bao() {
-
 	}
 
-	// ham khoi tao co doi so
 	public Bao(String maTaiLieu, String tenNXB, int soBanPhatHanh, String ngayPhatHanh) {
 		super(maTaiLieu, tenNXB, soBanPhatHanh);
-		this.ngayPhatHanh = ngayPhatHanh;
+		this.ngayPhatHanh_122 = ngayPhatHanh;
 	}
-
-	// ham nhap
 	public void nhapThongTin(Scanner sc) {
 		super.nhapThongTin(sc);
 		System.out.print("\tNhap ngay phat hanh: ");
-		ngayPhatHanh = sc.nextLine();
+		ngayPhatHanh_122 = sc.nextLine();
 	}
-
-	// ham hien thi
 	public void hienThiThongTin() {
 		super.hienThiThongTin();
-		System.out.println("\tNgay phat hanh: " + ngayPhatHanh);
+		System.out.println("\tNgay phat hanh: " + ngayPhatHanh_122);
 	}
 }

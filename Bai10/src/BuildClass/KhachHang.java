@@ -1,41 +1,29 @@
 package BuildClass;
-
 import java.util.Scanner;
-
 public class KhachHang {
-	// Thuoc tinh
-	protected String tenChuHo;
-	protected int soNha;
-	protected String maCongTo;
-
-	// Phuong thuc
-	// Ham khoi tao khong doi so
+	protected String tenChuHo_122;
+	protected int soNha_122;
+	protected String maCongTo_122;
 	public KhachHang() {
 
 	}
-
-	// Ham khoi tao co doi so
 	public KhachHang(String tenChuHo, int soNha, String maCongTo) {
-		this.tenChuHo = tenChuHo;
-		this.soNha = soNha;
-		this.maCongTo = maCongTo;
+		this.tenChuHo_122 = tenChuHo;
+		this.soNha_122 = soNha;
+		this.maCongTo_122 = maCongTo;
 	}
-
-	// Ham nhap
 	public void nhapThongTin(Scanner sc) {
 		System.out.print("\tNhap ten chu ho: ");
-		tenChuHo = sc.nextLine();
+		tenChuHo_122 = sc.nextLine();
 		System.out.print("\tNhap so nha: ");
-		soNha = sc.nextInt();
+		soNha_122 = sc.nextInt();
 		sc.nextLine();
 		System.out.print("\tNhap ma cong to: ");
-		maCongTo = sc.nextLine();
+		maCongTo_122 = sc.nextLine();
 	}
-
-	// Hm hien thi
 	public void hienThiThongTin() {
-		System.out.println("\tTen chu ho: " + tenChuHo);
-		System.out.println("\tSo nha: " + soNha);
-		System.out.println("\tMa cong to: " + maCongTo);
+		System.out.println("\tTen chu ho: " + tenChuHo_122);
+		System.out.println("\tSo nha: " + soNha_122);
+		System.out.println("\tMa cong to: " + maCongTo_122);
 	}
 }

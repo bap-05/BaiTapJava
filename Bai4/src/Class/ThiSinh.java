@@ -1,51 +1,36 @@
 package Class;
-
 import java.util.Scanner;
-
 public class ThiSinh {
-	// thuoc tinh
-	private int soBD;
-	private String hoTen;
-	private String diaChi;
-	private String dienUuTien;
-
-	// phuong thuc
-	// ham khoi tao khong doi so
+	private int soBD_122;
+	private String hoTen_122;
+	private String diaChi_122;
+	private String dienUuTien_122;
 	public ThiSinh() {
-
 	}
-
-	// ham khoi tao co doi so
 	public ThiSinh(int soBD, String hoTen, String diaChi, String dienUuTien) {
-		this.soBD = soBD;
-		this.hoTen = hoTen;
-		this.diaChi = diaChi;
-		this.dienUuTien = dienUuTien;
+		this.soBD_122 = soBD;
+		this.hoTen_122 = hoTen;
+		this.diaChi_122 = diaChi;
+		this.dienUuTien_122 = dienUuTien;
 	}
-
-	// ham nhap
 	public void nhapThongTin(Scanner sc) {
 		System.out.print("\tNhap so bao danh: ");
-		soBD = sc.nextInt();
+		soBD_122 = sc.nextInt();
 		sc.nextLine();
 		System.out.print("\tNhap ho ten: ");
-		hoTen = sc.nextLine();
+		hoTen_122 = sc.nextLine();
 		System.out.print("\tNhap dia chi: ");
-		diaChi = sc.nextLine();
+		diaChi_122 = sc.nextLine();
 		System.out.print("\tNhap dien uu tien: ");
-		dienUuTien = sc.nextLine();
+		dienUuTien_122 = sc.nextLine();
 	}
-
-	// ham hien thi
 	public void hienThiThongTin() {
-		System.out.println("\tSo bao danh: " + soBD);
-		System.out.println("\tHo ten: " + hoTen);
-		System.out.println("\tDia chi: " + diaChi);
-		System.out.println("\tDien uu tien: " + dienUuTien);
+		System.out.println("\tSo bao danh: " + soBD_122);
+		System.out.println("\tHo ten: " + hoTen_122);
+		System.out.println("\tDia chi: " + diaChi_122);
+		System.out.println("\tDien uu tien: " + dienUuTien_122);
 	}
-
-	// ham lay ra thong tin ve so bao danh
 	public int getSoBD() {
-		return soBD;
+		return soBD_122;
 	}
 }
